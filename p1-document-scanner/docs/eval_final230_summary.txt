@@ -1,0 +1,11 @@
+Summary
+  images                : 200
+  success (<= 1.0% diag) : 197/200 = 98.5%
+    id                  : 36/37
+    id_thumb            : 13/15
+    page                : 100/100
+    page_thumb          : 48/48
+  empty desk -> 'none'  : 30/30
+  median max-corner err : 2.38 px before refinement -> 0.64 px after
+  mean NCC vs clean page: 0.694 (successful only: 0.697)
+  by method             : hough 50/51, contour 88/89, background 37/37, threshold 22/23

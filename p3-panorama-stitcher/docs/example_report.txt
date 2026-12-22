@@ -1,0 +1,29 @@
+
+Images (6):
+  [0] IMG_00.jpg                    1021 keypoints
+  [1] IMG_01.jpg                    1806 keypoints (reference)
+  [2] IMG_02.jpg                    2679 keypoints
+  [3] IMG_03.jpg                    2461 keypoints
+  [4] IMG_04.jpg                    1530 keypoints
+  [5] IMG_99.jpg                     523 keypoints (DISCARDED: no reliable overlap)
+
+Inlier matches per pair (blank = not a reliable overlap):
+           0     1     2     3     4     5
+    0                            147      
+    1                307         198      
+    2          307         398            
+    3                398                  
+    4    147   198                        
+    5                                     
+
+Spanning tree edges : [(2, 3), (1, 2), (1, 4), (0, 4)]
+Detected order (L->R): IMG_00.jpg -> IMG_04.jpg -> IMG_01.jpg -> IMG_02.jpg -> IMG_03.jpg
+Projection          : cylindrical (focal estimate 1056 px)
+Alignment RMS       : 0.79 px after chaining -> 0.79 px after global refinement
+Exposure gains      : [1.069, 1.004, 1.004, 0.971, 0.963] (in order [0, 4, 1, 2, 3])
+Canvas 3912x1038, cropped to 3735x769
+Timings: features 1.06s, registration 2.54s, warping 0.24s, blending 0.80s
+
+Panorama -> samples/landmark_panorama.jpg  (4.7s total)
+Debug figures -> /tmp/p3dbg/
+Blending comparison -> docs/blending_comparison.jpg

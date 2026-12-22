@@ -1,0 +1,188 @@
+{
+  "image": "tilted_01.jpg",
+  "total_egp": 6.75,
+  "counts": {
+    "1 EGP": 2,
+    "50 PT": 6,
+    "50 PT (2005, large)": 3,
+    "25 PT": 1
+  },
+  "warning": "",
+  "px_per_mm": 5.171,
+  "card_corners": [
+    [
+      611.2000122070312,
+      682.5999755859375
+    ],
+    [
+      1034.9000244140625,
+      625.0999755859375
+    ],
+    [
+      1095.9000244140625,
+      915.0
+    ],
+    [
+      655.7000122070312,
+      951.2000122070312
+    ]
+  ],
+  "coins": [
+    {
+      "denomination": "1egp",
+      "value_egp": 1.0,
+      "diameter_mm": 24.51,
+      "colour": "bimetal",
+      "b_centre": 36.0,
+      "b_ring": -2.0,
+      "centre_px": [
+        878.6,
+        425.0
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt",
+      "value_egp": 0.5,
+      "diameter_mm": 22.71,
+      "colour": "gold",
+      "b_centre": 43.0,
+      "b_ring": 43.0,
+      "centre_px": [
+        1245.9,
+        591.3
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "1egp",
+      "value_egp": 1.0,
+      "diameter_mm": 24.45,
+      "colour": "bimetal",
+      "b_centre": 39.0,
+      "b_ring": -2.0,
+      "centre_px": [
+        1078.1,
+        467.7
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt",
+      "value_egp": 0.5,
+      "diameter_mm": 22.74,
+      "colour": "gold",
+      "b_centre": 40.0,
+      "b_ring": 40.0,
+      "centre_px": [
+        556.7,
+        593.6
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt_old",
+      "value_egp": 0.5,
+      "diameter_mm": 24.65,
+      "colour": "gold",
+      "b_centre": 39.0,
+      "b_ring": 39.0,
+      "centre_px": [
+        577.7,
+        346.3
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt_old",
+      "value_egp": 0.5,
+      "diameter_mm": 24.38,
+      "colour": "gold",
+      "b_centre": 44.0,
+      "b_ring": 44.0,
+      "centre_px": [
+        1040.4,
+        330.4
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt_old",
+      "value_egp": 0.5,
+      "diameter_mm": 24.5,
+      "colour": "gold",
+      "b_centre": 38.0,
+      "b_ring": 39.0,
+      "centre_px": [
+        1173.7,
+        280.9
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt",
+      "value_egp": 0.5,
+      "diameter_mm": 23.48,
+      "colour": "gold",
+      "b_centre": 39.0,
+      "b_ring": 40.0,
+      "centre_px": [
+        409.3,
+        432.0
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt",
+      "value_egp": 0.5,
+      "diameter_mm": 22.53,
+      "colour": "gold",
+      "b_centre": 42.0,
+      "b_ring": 42.0,
+      "centre_px": [
+        752.3,
+        304.7
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt",
+      "value_egp": 0.5,
+      "diameter_mm": 22.85,
+      "colour": "gold",
+      "b_centre": 37.0,
+      "b_ring": 38.0,
+      "centre_px": [
+        481.8,
+        728.2
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "50pt",
+      "value_egp": 0.5,
+      "diameter_mm": 22.65,
+      "colour": "gold",
+      "b_centre": 42.0,
+      "b_ring": 43.0,
+      "centre_px": [
+        715.7,
+        445.5
+      ],
+      "flag": ""
+    },
+    {
+      "denomination": "25pt",
+      "value_egp": 0.25,
+      "diameter_mm": 20.76,
+      "colour": "silver",
+      "b_centre": -2.0,
+      "b_ring": -2.0,
+      "centre_px": [
+        456.1,
+        568.6
+      ],
+      "flag": ""
+    }
+  ]
+}
