@@ -1,0 +1,66 @@
+  [1/40] id_000.jpg     even    found=True err=0.001 flat_clahe:5
+  [2/40] id_002.jpg     sun     found=True err=0.003 flat_clahe:4
+  [3/40] id_004.jpg     shadow  found=True err=0.002 flat_clahe:5
+  [4/40] id_006.jpg     glare   found=True err=0.001 flat_clahe:2
+  [5/40] id_008.jpg     mixed   found=True err=0.001 flat_clahe:3
+  [6/40] id_010.jpg     even    found=True err=0.002 flat_clahe:5
+  [7/40] id_012.jpg     sun     found=True err=0.002 flat_clahe:5
+  [8/40] id_014.jpg     shadow  found=False err=0.655 flat_clahe:0
+  [9/40] id_016.jpg     glare   found=True err=0.001 flat_clahe:3
+  [10/40] id_018.jpg     mixed   found=True err=0.001 flat_clahe:4
+  [11/40] id_020.jpg     even    found=True err=0.001 flat_clahe:5
+  [12/40] id_022.jpg     sun     found=True err=0.004 flat_clahe:5
+  [13/40] id_024.jpg     shadow  found=True err=0.002 flat_clahe:5
+  [14/40] id_026.jpg     glare   found=True err=0.003 flat_clahe:2
+  [15/40] id_028.jpg     mixed   found=True err=0.001 flat_clahe:5
+  [16/40] id_030.jpg     even    found=True err=0.001 flat_clahe:5
+  [17/40] id_032.jpg     sun     found=True err=0.002 flat_clahe:5
+  [18/40] id_034.jpg     shadow  found=True err=0.001 flat_clahe:4
+  [19/40] id_036.jpg     glare   found=True err=0.005 flat_clahe:4
+  [20/40] id_038.jpg     mixed   found=True err=0.004 flat_clahe:4
+  [21/40] tag_001.jpg    even    found=True err=0.001 flat_clahe:5
+  [22/40] tag_003.jpg    sun     found=True err=0.001 flat_clahe:5
+  [23/40] tag_005.jpg    shadow  found=True err=0.001 flat_clahe:5
+  [24/40] tag_007.jpg    glare   found=True err=0.001 flat_clahe:3
+  [25/40] tag_009.jpg    mixed   found=True err=0.001 flat_clahe:4
+  [26/40] tag_011.jpg    even    found=True err=0.001 flat_clahe:4
+  [27/40] tag_013.jpg    sun     found=True err=0.001 flat_clahe:5
+  [28/40] tag_015.jpg    shadow  found=True err=0.002 flat_clahe:4
+  [29/40] tag_017.jpg    glare   found=True err=0.001 flat_clahe:2
+  [30/40] tag_019.jpg    mixed   found=True err=0.002 flat_clahe:5
+  [31/40] tag_021.jpg    even    found=True err=0.001 flat_clahe:3
+  [32/40] tag_023.jpg    sun     found=True err=0.002 flat_clahe:5
+  [33/40] tag_025.jpg    shadow  found=True err=0.001 flat_clahe:5
+  [34/40] tag_027.jpg    glare   found=True err=0.002 flat_clahe:3
+  [35/40] tag_029.jpg    mixed   found=True err=0.002 flat_clahe:4
+  [36/40] tag_031.jpg    even    found=False err=0.203 flat_clahe:2
+  [37/40] tag_033.jpg    sun     found=True err=0.002 flat_clahe:5
+  [38/40] tag_035.jpg    shadow  found=True err=0.001 flat_clahe:5
+  [39/40] tag_037.jpg    glare   found=True err=0.002 flat_clahe:5
+  [40/40] tag_039.jpg    mixed   found=True err=0.001 flat_clahe:1
+
+photos: 40
+card found (corner error < 2% of diagonal): 38/40   median corner error 0.14%    card type right: 38/40   detection time 0.29s
+   even    found 7/8
+   sun     found 8/8
+   shadow  found 7/8
+   glare   found 8/8
+   mixed   found 8/8
+
+variant                             fields exact  char err     even     sun  shadow   glare   mixed
+flat_clahe|psm6                            80.0%      7.6%      85%     98%     82%     60%     75%
+sweep|clip1.0|tiles4                       80.0%      6.8%      92%     90%     85%     62%     70%
+sweep|clip1.0|tiles8                       80.5%      6.9%      88%     92%     85%     62%     75%
+sweep|clip1.0|tiles16                      82.0%      6.3%      92%     92%     85%     65%     75%
+sweep|clip2.0|tiles4                       81.5%      7.5%      92%     98%     85%     62%     70%
+sweep|clip2.0|tiles8                       80.0%      7.6%      85%     98%     82%     60%     75%
+sweep|clip2.0|tiles16                      80.5%      6.8%      92%     92%     82%     65%     70%
+sweep|clip3.0|tiles4                       76.0%     10.7%      68%     98%     82%     60%     72%
+sweep|clip3.0|tiles8                       76.5%     10.8%      78%     98%     75%     60%     72%
+sweep|clip3.0|tiles16                      78.5%      8.2%      85%     92%     78%     62%     75%
+sweep|clip4.0|tiles4                       77.0%      8.7%      75%     95%     75%     65%     75%
+sweep|clip4.0|tiles8                       74.5%     10.5%      78%     92%     78%     58%     68%
+sweep|clip4.0|tiles16                      79.5%      9.3%      82%     92%     88%     62%     72%
+sweep|clip8.0|tiles4                       65.0%     14.0%      72%     82%     40%     68%     62%
+sweep|clip8.0|tiles8                       66.5%     14.3%      70%     88%     48%     62%     65%
+sweep|clip8.0|tiles16                      64.0%     13.0%      68%     90%     48%     65%     50%

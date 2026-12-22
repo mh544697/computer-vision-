@@ -1,0 +1,32 @@
+{
+ "kind": "id",
+ "condition": "shadow",
+ "fields": {
+  "name": "SALMA OSMAN",
+  "nationality": "INDONESIA",
+  "passport": "S12597074",
+  "group": "GRP 8288",
+  "camp": "MINA 21E"
+ },
+ "corners": [
+  [
+   1054.949951171875,
+   548.47998046875
+  ],
+  [
+   661.5399780273438,
+   1271.4200439453125
+  ],
+  [
+   202.6999969482422,
+   1042.9100341796875
+  ],
+  [
+   580.969970703125,
+   294.8299865722656
+  ]
+ ],
+ "background": "sand",
+ "tilt_deg": 6.8,
+ "jpeg_quality": 83
+}

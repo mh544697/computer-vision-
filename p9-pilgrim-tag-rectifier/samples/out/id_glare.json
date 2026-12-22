@@ -1,0 +1,28 @@
+{
+ "photo": "id_glare.jpg",
+ "corners": [
+  [
+   971.8,
+   849.8
+  ],
+  [
+   453.6,
+   1428.9
+  ],
+  [
+   82.0,
+   1071.9
+  ],
+  [
+   634.2,
+   523.1
+  ]
+ ],
+ "aspect": 1.585,
+ "kind": "id",
+ "confidence": 1.0,
+ "method": "lines+refined",
+ "rotated": 180,
+ "text": "oS:\nee\nMRA\nIS]\n5\nEGG\nHe\nNAME\nRANIA SOLIMAN\nNATIONALITY\nLIBYA\n,\ni\nPASSPORT Ni\u2018\nN763650<.\nGROUP\nCAMP\nXx\n=A\nGRP 7316 MINA 56E\nPILGRIM<LIB<N76365023<<7316<<<",
+ "ocr_confidence": 63.5
+}

@@ -1,0 +1,28 @@
+{
+ "photo": "id_shadow.jpg",
+ "corners": [
+  [
+   1056.5,
+   549.2
+  ],
+  [
+   663.0,
+   1271.6
+  ],
+  [
+   203.6,
+   1042.5
+  ],
+  [
+   581.7,
+   294.9
+  ]
+ ],
+ "aspect": 1.585,
+ "kind": "id",
+ "confidence": 0.863,
+ "method": "lines+refined",
+ "rotated": 0,
+ "text": "Ajj PILGRIM CAR\nNAME\nSALMA OSMAN\nNATIONALITY\nINDONESIA\nPASSPORT NO\n$12597074\nGROUP\nCAMP\n\u2018\\\nJ\nGRP 8288 MINA 21E\n| PI LGRIM<IND<S12597074<<8288<<<",
+ "ocr_confidence": 86.0
+}

@@ -1,0 +1,32 @@
+{
+ "kind": "id",
+ "condition": "glare",
+ "fields": {
+  "name": "RANIA SOLIMAN",
+  "nationality": "LIBYA",
+  "passport": "N76365023",
+  "group": "GRP 7316",
+  "camp": "MINA 56E"
+ },
+ "corners": [
+  [
+   971.0399780273438,
+   850.0
+  ],
+  [
+   452.9700012207031,
+   1429.27001953125
+  ],
+  [
+   81.80999755859375,
+   1071.6300048828125
+  ],
+  [
+   633.77001953125,
+   523.1400146484375
+  ]
+ ],
+ "background": "fabric",
+ "tilt_deg": 12.1,
+ "jpeg_quality": 78
+}

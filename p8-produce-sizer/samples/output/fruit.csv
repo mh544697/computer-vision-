@@ -1,0 +1,19 @@
+photo,fruit,length_mm,width_mm,height_mm,grade,stage,volume_cm3,weight_g,naive_length_mm,fit_rms_px,flags
+tomato_001.jpg,1,39.62,38.71,32.13,below 47,red,25.8,24.5,44.14,0.44,
+tomato_001.jpg,2,66.31,65.6,54.45,57-67,red,124.0,117.8,76.56,0.38,
+tomato_001.jpg,7,98.98,52.07,43.22,82-102,red,116.6,110.8,120.59,16.23,outline does not look like an ellipsoid (fit 16.2 px): misshapen or merged?
+tomato_001.jpg,8,51.69,48.72,40.43,47-57,red,53.3,50.6,55.44,0.38,
+tomato_001.jpg,9,41.63,39.72,32.97,below 47,red,28.5,27.1,43.98,0.36,
+tomato_001.jpg,10,45.8,42.97,35.66,below 47,green,36.7,34.9,48.05,0.46,
+tomato_001.jpg,11,91.41,85.27,70.77,82-102,turning,288.8,274.4,101.08,0.59,
+tomato_001.jpg,12,85.11,46.71,38.77,82-102,light_red,80.7,76.7,104.44,6.91,outline does not look like an ellipsoid (fit 6.9 px): misshapen or merged?
+tomato_001.jpg,13,108.51,46.22,38.36,102+,red,100.7,95.7,125.54,6.3,outline does not look like an ellipsoid (fit 6.3 px): misshapen or merged?
+tomato_oblique.jpg,1,68.19,65.01,53.96,67-82,red,125.3,119.0,93.05,0.37,
+tomato_oblique.jpg,2,50.7,41.09,34.11,47-57,turning,37.2,35.3,55.2,3.96,outline does not look like an ellipsoid (fit 4.0 px): misshapen or merged?
+tomato_oblique.jpg,3,47.74,45.04,37.38,47-57,red,42.1,40.0,61.94,0.41,
+tomato_oblique.jpg,4,75.98,71.06,58.98,67-82,light_red,166.7,158.4,98.74,0.52,
+tomato_oblique.jpg,5,66.79,62.93,52.23,57-67,green,114.9,109.2,81.55,0.42,
+tomato_oblique.jpg,6,99.54,97.08,80.58,82-102,turning,407.7,387.3,141.78,28.09,outline does not look like an ellipsoid (fit 28.1 px): misshapen or merged?
+tomato_oblique.jpg,7,58.54,58.31,48.4,57-67,red,86.5,82.2,69.68,0.4,
+tomato_oblique.jpg,8,57.32,54.59,45.31,57-67,turning,74.2,70.5,63.5,0.49,
+tomato_oblique.jpg,9,61.18,58.37,48.44,57-67,light_red,90.6,86.0,71.66,0.55,

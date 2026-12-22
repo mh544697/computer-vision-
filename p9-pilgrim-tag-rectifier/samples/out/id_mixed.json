@@ -1,0 +1,28 @@
+{
+ "photo": "id_mixed.jpg",
+ "corners": [
+  [
+   292.5,
+   874.9
+  ],
+  [
+   894.0,
+   539.0
+  ],
+  [
+   1129.3,
+   928.6
+  ],
+  [
+   575.1,
+   1353.1
+  ]
+ ],
+ "aspect": 1.585,
+ "kind": "id",
+ "confidence": 0.863,
+ "method": "lines+refined",
+ "rotated": 0,
+ "text": "PILGRIM IDENTI\nNAME\nFATMA ZAKI\nNATIONALITY\nEGYPT\nPASSPORT NO\nP02002958\nGROUP\nCAMP\nGRP 4013\nMINA 22F\n002958<<4013<<<",
+ "ocr_confidence": 89.2
+}

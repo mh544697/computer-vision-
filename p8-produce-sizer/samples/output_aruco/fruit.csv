@@ -1,0 +1,12 @@
+photo,fruit,length_mm,width_mm,height_mm,grade,stage,volume_cm3,weight_g,naive_length_mm,fit_rms_px,flags
+tomato_paper_aruco.jpg,2,77.4,72.88,60.49,67-82,light_red,178.7,169.7,89.34,1.43,
+tomato_paper_aruco.jpg,3,42.26,41.32,34.3,below 47,green,31.4,29.8,51.02,0.35,
+tomato_paper_aruco.jpg,4,50.4,48.98,40.65,47-57,light_red,52.5,49.9,60.53,0.37,
+tomato_paper_aruco.jpg,5,81.75,80.93,67.17,67-82,light_red,232.7,221.0,104.92,0.47,
+tomato_paper_aruco.jpg,6,42.01,41.12,34.13,below 47,green,30.9,29.3,49.19,0.39,
+tomato_paper_aruco.jpg,7,51.23,48.54,40.29,47-57,green,52.5,49.8,55.64,0.55,
+tomato_paper_aruco.jpg,8,45.83,45.5,37.77,below 47,red,41.2,39.2,49.45,0.37,
+tomato_paper_aruco.jpg,9,46.31,43.76,36.32,below 47,red,38.5,36.6,49.51,0.36,
+tomato_paper_aruco.jpg,10,84.56,79.74,66.18,82-102,turning,233.7,222.0,92.95,0.41,cut off by the frame edge
+tomato_paper_aruco.jpg,11,52.09,48.83,40.53,47-57,light_red,54.0,51.3,64.04,0.43,
+tomato_paper_aruco.jpg,12,62.97,61.55,51.09,57-67,light_red,103.7,98.5,75.27,2.09,

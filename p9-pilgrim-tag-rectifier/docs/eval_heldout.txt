@@ -1,0 +1,79 @@
+  [1/60] id_000.jpg     even    found=True err=0.002 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:4 auto (best of both):5
+  [2/60] id_002.jpg     sun     found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [3/60] id_004.jpg     shadow  found=False err=0.138 rectified:3 wb:3 gray_clahe:2 white_clahe:2 wb_clahe:2 flat:5 flat_clahe:4 flat_clahe_bin:4 auto (best of both):4
+  [4/60] id_006.jpg     glare   found=True err=0.001 rectified:4 wb:4 gray_clahe:4 white_clahe:4 wb_clahe:4 flat:3 flat_clahe:3 flat_clahe_bin:4 auto (best of both):3
+  [5/60] id_008.jpg     mixed   found=True err=0.001 rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:4 flat_clahe:4 flat_clahe_bin:3 auto (best of both):4
+  [6/60] id_010.jpg     even    found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:4 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [7/60] id_012.jpg     sun     found=True err=0.002 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [8/60] id_014.jpg     shadow  found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [9/60] id_016.jpg     glare   found=True err=0.001 rectified:2 wb:3 gray_clahe:3 white_clahe:4 wb_clahe:3 flat:2 flat_clahe:3 flat_clahe_bin:4 auto (best of both):3
+  [10/60] id_018.jpg     mixed   found=True err=0.001 rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:2 flat_clahe:5 flat_clahe_bin:4 auto (best of both):5
+  [11/60] id_020.jpg     even    found=True err=0.002 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [12/60] id_022.jpg     sun     found=True err=0.004 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [13/60] id_024.jpg     shadow  found=True err=0.001 rectified:0 wb:0 gray_clahe:5 white_clahe:0 wb_clahe:0 flat:5 flat_clahe:4 flat_clahe_bin:5 auto (best of both):4
+  [14/60] id_026.jpg     glare   found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [15/60] id_028.jpg     mixed   found=True err=0.002 rectified:0 wb:0 gray_clahe:1 white_clahe:1 wb_clahe:1 flat:3 flat_clahe:4 flat_clahe_bin:5 auto (best of both):4
+  [16/60] id_030.jpg     even    found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [17/60] id_032.jpg     sun     found=False err=inf rectified:4 wb:4 gray_clahe:2 white_clahe:2 wb_clahe:2 flat:4 flat_clahe:1 flat_clahe_bin:2 auto (best of both):1
+  [18/60] id_034.jpg     shadow  found=True err=0.002 rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [19/60] id_036.jpg     glare   found=True err=0.002 rectified:3 wb:3 gray_clahe:4 white_clahe:4 wb_clahe:5 flat:4 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [20/60] id_038.jpg     mixed   found=True err=0.002 rectified:2 wb:1 gray_clahe:2 white_clahe:2 wb_clahe:1 flat:3 flat_clahe:3 flat_clahe_bin:4 auto (best of both):3
+  [21/60] id_040.jpg     even    found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:3 auto (best of both):5
+  [22/60] id_042.jpg     sun     found=False err=inf rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:0 flat_clahe:0 flat_clahe_bin:0 auto (best of both):0
+  [23/60] id_044.jpg     shadow  found=True err=0.005 rectified:1 wb:1 gray_clahe:1 white_clahe:1 wb_clahe:1 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [24/60] id_046.jpg     glare   found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:4 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [25/60] id_048.jpg     mixed   found=True err=0.002 rectified:1 wb:1 gray_clahe:1 white_clahe:1 wb_clahe:1 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [26/60] id_050.jpg     even    found=True err=0.002 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:4 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [27/60] id_052.jpg     sun     found=True err=0.002 rectified:5 wb:5 gray_clahe:4 white_clahe:5 wb_clahe:5 flat:4 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [28/60] id_054.jpg     shadow  found=True err=0.001 rectified:1 wb:1 gray_clahe:1 white_clahe:1 wb_clahe:1 flat:5 flat_clahe:5 flat_clahe_bin:3 auto (best of both):5
+  [29/60] id_056.jpg     glare   found=True err=0.001 rectified:3 wb:3 gray_clahe:2 white_clahe:2 wb_clahe:2 flat:3 flat_clahe:3 flat_clahe_bin:2 auto (best of both):3
+  [30/60] id_058.jpg     mixed   found=False err=0.115 rectified:3 wb:3 gray_clahe:2 white_clahe:2 wb_clahe:2 flat:3 flat_clahe:3 flat_clahe_bin:4 auto (best of both):3
+  [31/60] tag_001.jpg    even    found=True err=0.000 rectified:5 wb:5 gray_clahe:4 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:4 auto (best of both):5
+  [32/60] tag_003.jpg    sun     found=True err=0.005 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:4 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [33/60] tag_005.jpg    shadow  found=True err=0.002 rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:5 flat_clahe:5 flat_clahe_bin:4 auto (best of both):5
+  [34/60] tag_007.jpg    glare   found=True err=0.001 rectified:3 wb:3 gray_clahe:2 white_clahe:2 wb_clahe:2 flat:2 flat_clahe:3 flat_clahe_bin:3 auto (best of both):3
+  [35/60] tag_009.jpg    mixed   found=True err=0.002 rectified:2 wb:2 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:2 auto (best of both):5
+  [36/60] tag_011.jpg    even    found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [37/60] tag_013.jpg    sun     found=True err=0.006 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:4 flat_clahe_bin:3 auto (best of both):4
+  [38/60] tag_015.jpg    shadow  found=True err=0.001 rectified:2 wb:2 gray_clahe:4 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:4 auto (best of both):5
+  [39/60] tag_017.jpg    glare   found=True err=0.001 rectified:3 wb:3 gray_clahe:3 white_clahe:3 wb_clahe:3 flat:3 flat_clahe:3 flat_clahe_bin:2 auto (best of both):3
+  [40/60] tag_019.jpg    mixed   found=True err=0.002 rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:0 flat_clahe:0 flat_clahe_bin:2 auto (best of both):0
+  [41/60] tag_021.jpg    even    found=True err=0.002 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:3 auto (best of both):5
+  [42/60] tag_023.jpg    sun     found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:3 wb_clahe:3 flat:3 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [43/60] tag_025.jpg    shadow  found=True err=0.001 rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:4 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [44/60] tag_027.jpg    glare   found=True err=0.001 rectified:4 wb:4 gray_clahe:4 white_clahe:4 wb_clahe:4 flat:4 flat_clahe:4 flat_clahe_bin:4 auto (best of both):4
+  [45/60] tag_029.jpg    mixed   found=True err=0.002 rectified:3 wb:3 gray_clahe:3 white_clahe:3 wb_clahe:3 flat:3 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [46/60] tag_031.jpg    even    found=True err=0.001 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:4 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [47/60] tag_033.jpg    sun     found=False err=inf rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:0 flat_clahe:0 flat_clahe_bin:0 auto (best of both):0
+  [48/60] tag_035.jpg    shadow  found=True err=0.001 rectified:2 wb:2 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:4 auto (best of both):5
+  [49/60] tag_037.jpg    glare   found=True err=0.003 rectified:1 wb:1 gray_clahe:2 white_clahe:2 wb_clahe:2 flat:2 flat_clahe:2 flat_clahe_bin:2 auto (best of both):2
+  [50/60] tag_039.jpg    mixed   found=True err=0.001 rectified:3 wb:3 gray_clahe:5 white_clahe:5 wb_clahe:4 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [51/60] tag_041.jpg    even    found=True err=0.002 rectified:5 wb:5 gray_clahe:4 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [52/60] tag_043.jpg    sun     found=True err=0.002 rectified:5 wb:5 gray_clahe:2 white_clahe:3 wb_clahe:3 flat:4 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [53/60] tag_045.jpg    shadow  found=True err=0.002 rectified:0 wb:0 gray_clahe:3 white_clahe:2 wb_clahe:5 flat:5 flat_clahe:4 flat_clahe_bin:5 auto (best of both):4
+  [54/60] tag_047.jpg    glare   found=True err=0.001 rectified:2 wb:2 gray_clahe:4 white_clahe:4 wb_clahe:4 flat:3 flat_clahe:2 flat_clahe_bin:4 auto (best of both):2
+  [55/60] tag_049.jpg    mixed   found=False err=inf rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:0 flat_clahe:0 flat_clahe_bin:0 auto (best of both):0
+  [56/60] tag_051.jpg    even    found=True err=0.002 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:5 auto (best of both):5
+  [57/60] tag_053.jpg    sun     found=True err=0.002 rectified:5 wb:5 gray_clahe:5 white_clahe:5 wb_clahe:5 flat:5 flat_clahe:5 flat_clahe_bin:3 auto (best of both):5
+  [58/60] tag_055.jpg    shadow  found=True err=0.002 rectified:2 wb:2 gray_clahe:2 white_clahe:2 wb_clahe:2 flat:5 flat_clahe:4 flat_clahe_bin:5 auto (best of both):4
+  [59/60] tag_057.jpg    glare   found=True err=0.001 rectified:2 wb:2 gray_clahe:3 white_clahe:3 wb_clahe:3 flat:3 flat_clahe:3 flat_clahe_bin:4 auto (best of both):3
+  [60/60] tag_059.jpg    mixed   found=True err=0.002 rectified:0 wb:0 gray_clahe:0 white_clahe:0 wb_clahe:0 flat:3 flat_clahe:3 flat_clahe_bin:3 auto (best of both):3
+
+photos: 60
+card found (corner error < 2% of diagonal): 54/60   median corner error 0.15%    card type right: 53/60   detection time 0.23s
+   even    found 12/12
+   sun     found 9/12
+   shadow  found 11/12
+   glare   found 12/12
+   mixed   found 10/12
+
+variant                             fields exact  char err     even     sun  shadow   glare   mixed
+rectified|psm11                            58.7%     24.6%     100%     82%     27%     62%     23%
+wb|psm11                                   58.7%     24.7%     100%     82%     27%     63%     22%
+gray_clahe|psm11                           63.0%     20.1%      97%     72%     47%     68%     32%
+white_clahe|psm11                          61.7%     21.1%      98%     72%     38%     68%     32%
+wb_clahe|psm11                             62.0%     20.8%      97%     72%     43%     70%     28%
+flat|psm11                                 79.3%      9.6%     100%     73%     98%     65%     60%
+flat_clahe|psm11                           81.3%      8.2%     100%     75%     93%     68%     70%
+flat_clahe_bin|psm11                       79.0%      7.4%      90%     72%     90%     73%     70%
+auto (best of both)|psm11                  81.3%      8.1%     100%     75%     93%     68%     70%

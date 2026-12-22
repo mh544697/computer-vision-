@@ -1,0 +1,7 @@
+numpy>=1.24
+opencv-python>=4.8
+Pillow>=10.1          # tools/make_tags.py (drawing the cards)
+matplotlib>=3.7       # tools/figures.py
+pytest>=7
+# optional, for --ocr: pytesseract + the Tesseract program (see README)
+# pytesseract>=0.3.10
