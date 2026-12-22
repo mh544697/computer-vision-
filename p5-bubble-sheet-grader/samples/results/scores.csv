@@ -1,0 +1,9 @@
+file,student_id,score,percent,responses,flags
+sheet_000.jpg,696488,25,62.5,CE?AC?ACCADAAC*ACEABBABECDABA?DACBAB?A*E,Q3: faint or partial mark on C | Q6: mark on D plus a partial mark on E | Q15: multiple marks: C+D | Q30: mark on C plus a partial mark on B | Q37: faint or partial mark on C | Q39: multiple marks: B+D
+sheet_001.jpg,677332,25,62.5,EECACDACCDCACCDA?BBBBCBEADABEC?DCBDBAEDE,Q17: faint or partial mark on E | Q31: mark on D plus a partial mark on B
+sheet_002.jpg,301959,22,55.0,CEBACCABDDDBAAEEECDBBEBECAAECBDBCAADCADE,
+sheet_003.jpg,333091,30,75.0,EE*ACDABEBDAAADAEEEBBCEEA--BCCDAC*ABCADE,Q3: multiple marks: B+D | Q34: multiple marks: A+B
+sheet_004.jpg,432472,25,62.5,CED*CDBCBDD?*ACACEBB-AEEADABC?DCCBAD?ADE,Q4: multiple marks: A+D | Q12: faint or partial mark on A | Q13: multiple marks: A+B | Q30: faint or partial mark on D | Q37: faint or partial mark on C
+sheet_005.jpg,138264,33,82.5,CECA?DACA-D*AADACEDBBCEEADABACDACBADCADE,Q5: faint or partial mark on C | Q12: multiple marks: A+D
+sheet_006.jpg,092619,31,77.5,C*CACDACBDDAAAD-EE**B**EA*-BCCDACBABCADE,Q2: multiple marks: A+B | Q19: multiple marks: A+E | Q20: multiple marks: B+E | Q22: multiple marks: C+D | Q23: multiple marks: B+E | Q26: multiple marks: C+D
+sheet_007.jpg,608598,11,27.5,EDBACCABC*ECACCBDB?BBACEADA?CAA?AAADECBB,Q10: multiple marks: C+E | Q19: mark on A plus a partial mark on E | Q28: faint or partial mark on A | Q32: mark on C plus a partial mark on D

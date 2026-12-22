@@ -1,0 +1,69 @@
+== normal class: 30 sheets, quiz layout (seed 5101)
+mark kind       n  read OK  flagged  SILENT
+answer       1045   100.0%     0.0%       0
+blank          37   100.0%     0.0%       0
+erased         38   100.0%    36.8%       0
+multiple       17   100.0%   100.0%       0
+partial        35   100.0%    54.3%       0
+faint          14   100.0%   100.0%       0
+tick           14   100.0%   100.0%       0
+
+sheets 30 (failed to read: 0), student ID exact 30/30, upside-down photos read correctly 0/0
+questions 1200: silent errors 0 (0.00%), sent to review 78 (6.5%), sheets with any silent error 0/30
+item facility: mean |measured - true| = 0.040 (max 0.133)
+
+== stress: 3x problem rate, 60 sheets, quiz layout (seed 5102)
+mark kind       n  read OK  flagged  SILENT
+answer       1622   100.0%     0.0%       0
+blank          68   100.0%     0.0%       0
+erased        235   100.0%    31.1%       0
+multiple      135   100.0%   100.0%       0
+partial       158   100.0%    58.2%       0
+faint         107    97.2%    97.2%       3
+tick           75    97.3%    97.3%       2
+
+sheets 60 (failed to read: 0), student ID exact 60/60, upside-down photos read correctly 13/13
+questions 2400: silent errors 5 (0.21%), sent to review 477 (19.9%), sheets with any silent error 5/60
+item facility: mean |measured - true| = 0.098 (max 0.200)
+
+== stress: 3x problem rate, 40 sheets, 60-question 4-option layout with 8-digit IDs (seed 5103)
+mark kind       n  read OK  flagged  SILENT
+answer       1645   100.0%     0.0%       0
+blank          75   100.0%     0.0%       0
+erased        220   100.0%    30.9%       0
+multiple      162   100.0%   100.0%       0
+partial       129   100.0%    62.0%       0
+faint         103    99.0%    99.0%       1
+tick           66   100.0%   100.0%       0
+
+sheets 40 (failed to read: 0), student ID exact 40/40, upside-down photos read correctly 6/6
+questions 2400: silent errors 1 (0.04%), sent to review 478 (19.9%), sheets with any silent error 1/40
+item facility: mean |measured - true| = 0.117 (max 0.250)
+
+== normal class, one corner marker covered on every photo (tools/cover_marker.py --seed 77)
+mark kind       n  read OK  flagged  SILENT
+answer       1045    99.3%     0.7%       0
+blank          37   100.0%     0.0%       0
+erased         38   100.0%    39.5%       0
+multiple       17   100.0%   100.0%       0
+partial        35   100.0%    54.3%       0
+faint          14   100.0%   100.0%       0
+tick           14   100.0%   100.0%       0
+
+sheets 30 (failed to read: 0), student ID exact 30/30, upside-down photos read correctly 0/0
+questions 1200: silent errors 0 (0.00%), sent to review 86 (7.2%), sheets with any silent error 0/30
+item facility: mean |measured - true| = 0.046 (max 0.167)
+
+== stress class, one corner marker covered on every photo (tools/cover_marker.py --seed 78)
+mark kind       n  read OK  flagged  SILENT
+answer       1622    99.1%     0.9%       0
+blank          68    98.5%     1.5%       0
+erased        235   100.0%    35.3%       0
+multiple      135    99.3%   100.0%       0
+partial       158   100.0%    58.9%       0
+faint         107    97.2%    97.2%       3
+tick           75    98.7%    98.7%       1
+
+sheets 60 (failed to read: 0), student ID exact 59/60, upside-down photos read correctly 13/13
+questions 2400: silent errors 4 (0.17%), sent to review 504 (21.0%), sheets with any silent error 4/60
+item facility: mean |measured - true| = 0.102 (max 0.217)
