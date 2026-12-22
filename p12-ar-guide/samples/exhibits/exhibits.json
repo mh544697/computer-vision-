@@ -1,0 +1,70 @@
+{
+ "aruco:3": {
+  "title": "Desert Light",
+  "lines": [
+   "Oil on canvas, 2019.",
+   "The artist painted the same dune at noon for a year."
+  ],
+  "colour": [
+   40,
+   110,
+   200
+  ],
+  "size_mm": 100.0
+ },
+ "aruco:7": {
+  "title": "Nile Delta, Aerial",
+  "lines": [
+   "Acrylic, 2021.",
+   "Fields and canals reduced to colour and line."
+  ],
+  "colour": [
+   60,
+   150,
+   60
+  ],
+  "size_mm": 100.0
+ },
+ "aruco:12": {
+  "title": "Cairo at Dusk",
+  "lines": [
+   "Mixed media, 2017.",
+   "Look for the minarets hidden in the stripes."
+  ],
+  "colour": [
+   30,
+   90,
+   180
+  ],
+  "size_mm": 100.0
+ },
+ "aruco:21": {
+  "title": "Red Sea Coral",
+  "lines": [
+   "Ink and pigment, 2022.",
+   "Made with the Faculty of Marine Science."
+  ],
+  "colour": [
+   150,
+   80,
+   40
+  ],
+  "size_mm": 100.0
+ },
+ "image:label_glass": {
+  "title": "Egyptian Glass",
+  "lines": [
+   "Core-formed vessels, c. 1350 BC.",
+   "Scan the label for the full story."
+  ],
+  "colour": [
+   60,
+   40,
+   120
+  ],
+  "image": "label_glass.png",
+  "width_mm": 210.0,
+  "height_mm": 148.0,
+  "gap_mm": 20
+ }
+}

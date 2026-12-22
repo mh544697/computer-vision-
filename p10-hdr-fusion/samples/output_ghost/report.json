@@ -1,0 +1,45 @@
+{
+ "photos": [
+  "samples/street_ghost/street_ghost_0.jpg",
+  "samples/street_ghost/street_ghost_1.jpg",
+  "samples/street_ghost/street_ghost_2.jpg"
+ ],
+ "exposure_times": [
+  0.00010777005081763491,
+  0.00043108020327053964,
+  0.0017243208130821586
+ ],
+ "shifts_px": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "response": "parametric",
+ "response_consistency": {
+  "parametric": 0.033493693343702446,
+  "parametric-linear": 0.038181116009425864,
+  "debevec": 0.32365534389894446
+ },
+ "dynamic_range": 3035.2,
+ "stops": 11.6,
+ "clipped_share_per_shot": [
+  0.0191,
+  0.0543,
+  0.7644
+ ],
+ "clipped_share_after": {
+  "reinhard": 0.012,
+  "durand": 0.0076,
+  "fusion": 0.0528
+ },
+ "seconds": 1.85
+}

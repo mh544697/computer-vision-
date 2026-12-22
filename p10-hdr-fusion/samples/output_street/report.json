@@ -1,0 +1,45 @@
+{
+ "photos": [
+  "samples/street/street_0.jpg",
+  "samples/street/street_1.jpg",
+  "samples/street/street_2.jpg"
+ ],
+ "exposure_times": [
+  0.0001097408530768007,
+  0.0004389634123072028,
+  0.0017558536492288113
+ ],
+ "shifts_px": [
+  [
+   5,
+   -5
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   2,
+   2
+  ]
+ ],
+ "response": "parametric",
+ "response_consistency": {
+  "parametric": 0.0344850114970523,
+  "parametric-linear": 0.04030968917173183,
+  "debevec": 0.04412235677339993
+ },
+ "dynamic_range": 2995.6,
+ "stops": 11.5,
+ "clipped_share_per_shot": [
+  0.008,
+  0.0408,
+  0.7828
+ ],
+ "clipped_share_after": {
+  "reinhard": 0.0085,
+  "durand": 0.0068,
+  "fusion": 0.0199
+ },
+ "seconds": 1.84
+}

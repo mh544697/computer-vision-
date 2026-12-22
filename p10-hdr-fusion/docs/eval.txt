@@ -1,0 +1,52 @@
+
+== data/test3  (20 scenes, 3 shots)
+  alignment: 60/60 shots within 1 px of the true hand-held shift
+  variant                                         shadows          mid   highlights within_third      crf_rms
+  full (parametric response, SNR weights)           0.086        0.015        0.013        97.9%        0.020
+  hat weights                                       0.128        0.017        0.015        97.0%        0.020
+  Debevec-Malik response                            0.104        0.019        0.030        97.9%        0.044
+  assumed gamma 2.2                                 0.402        0.022        0.031        88.3%        0.147
+  no alignment                                      0.241        0.018        0.025        91.9%        0.023
+  auto-selected response (CLI default)              0.086        0.015        0.013        97.9%        0.021
+  (shadows/mid/highlights: median error in stops; crf_rms: response-curve error, ln units)
+  auto-selection picked: parametric x19, parametric-linear x1
+  display: SSIM to the same rendering of the true scene | clipped (black or white) pixels
+    middle shot    SSIM 0.795 vs Durand(truth)    clipped   3.1%
+    reinhard       SSIM 0.978 vs Reinhard(truth)  clipped   0.9%
+    durand         SSIM 0.944 vs Durand(truth)    clipped   2.1%
+    fusion         SSIM 0.778 vs Durand(truth)    clipped   2.0%
+
+== data/test5  (15 scenes, 5 shots)
+  alignment: 72/75 shots within 1 px of the true hand-held shift
+  variant                                         shadows          mid   highlights within_third      crf_rms
+  full (parametric response, SNR weights)           0.048        0.014        0.013        97.5%        0.023
+  hat weights                                       0.111        0.019        0.015        97.3%        0.023
+  Debevec-Malik response                            0.080        0.020        0.025        97.4%        0.053
+  assumed gamma 2.2                                 0.205        0.016        0.020        95.2%        0.144
+  no alignment                                      0.225        0.017        0.022        90.6%        0.022
+  auto-selected response (CLI default)              0.048        0.014        0.013        97.5%        0.023
+  (shadows/mid/highlights: median error in stops; crf_rms: response-curve error, ln units)
+  auto-selection picked: parametric x15
+  display: SSIM to the same rendering of the true scene | clipped (black or white) pixels
+    middle shot    SSIM 0.808 vs Durand(truth)    clipped   2.6%
+    reinhard       SSIM 0.963 vs Reinhard(truth)  clipped   0.8%
+    durand         SSIM 0.931 vs Durand(truth)    clipped   3.7%
+    fusion         SSIM 0.786 vs Durand(truth)    clipped   1.6%
+
+== data/ghost  (20 scenes, 3 shots, with a moving person)
+  alignment: 58/60 shots within 1 px of the true hand-held shift
+  variant                                         shadows          mid   highlights within_third      crf_rms moving_wrong
+  full (parametric response, SNR weights)           0.084        0.015        0.014        97.1%        0.018        56.8%
+  hat weights                                       0.124        0.017        0.016        95.8%        0.018        71.6%
+  Debevec-Malik response                            0.525        0.093        0.144        84.6%        0.140        62.2%
+  assumed gamma 2.2                                 0.379        0.020        0.031        90.6%        0.140        57.1%
+  no alignment                                      0.258        0.018        0.023        91.4%        0.020        58.9%
+  auto-selected response (CLI default)              0.084        0.015        0.014        97.1%        0.018        56.8%
+  full + deghosting                                 0.083        0.015        0.013        98.1%        0.018         7.2%
+  (shadows/mid/highlights: median error in stops; crf_rms: response-curve error, ln units)
+  auto-selection picked: parametric x20
+  display: SSIM to the same rendering of the true scene | clipped (black or white) pixels
+    middle shot    SSIM 0.806 vs Durand(truth)    clipped   2.8%
+    reinhard       SSIM 0.980 vs Reinhard(truth)  clipped   0.8%
+    durand         SSIM 0.948 vs Durand(truth)    clipped   1.1%
+    fusion         SSIM 0.787 vs Durand(truth)    clipped   2.1%
