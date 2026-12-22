@@ -1,0 +1,21 @@
+{
+ "checkpoint": "86ec5a9c47ed.pt",
+ "backbone": "mobilenetv3_large_100",
+ "lexicon_words": 73,
+ "normal": {
+  "n": 500,
+  "segmentation": 0.968,
+  "oracle_letter_acc": 0.9459459459459459,
+  "letter_acc": 0.9510800508259212,
+  "word_acc_raw": 0.822,
+  "word_acc_lexicon": 0.954
+ },
+ "tight": {
+  "n": 500,
+  "segmentation": 0.708,
+  "oracle_letter_acc": 0.9195402298850575,
+  "letter_acc": 0.9354005167958657,
+  "word_acc_raw": 0.58,
+  "word_acc_lexicon": 0.7
+ }
+}
