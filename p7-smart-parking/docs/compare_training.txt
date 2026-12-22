@@ -1,0 +1,13 @@
+  features: data/day1
+  features: data/day4
+  features: data/day5
+  features: data/day2
+  features: data/day3
+
+                                                            data/day2                   data/day3
+logistic regression, 1 training day(s)      97.55% (exact* 85.2%)   98.15% (exact* 68.0%)
+logistic regression, 2 training day(s)      98.40% (exact* 83.2%)   98.92% (exact* 85.6%)
+logistic regression, 3 training day(s)      98.65% (exact* 89.0%)   98.93% (exact* 85.4%)
+MLP 32 hidden, all days                     98.15% (exact* 74.6%)   99.34% (exact* 98.1%)
+MLP 64-32 hidden, all days                  98.46% (exact* 78.9%)   99.39% (exact* 99.0%)
+gradient boosting, all days                 97.83% (exact* 75.6%)   99.29% (exact* 99.2%)

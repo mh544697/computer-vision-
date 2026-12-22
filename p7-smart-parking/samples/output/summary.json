@@ -1,0 +1,163 @@
+{
+ "frames": 91,
+ "from": "07:30",
+ "to": "10:30",
+ "peak_occupied": 19,
+ "peak_time": "09:16",
+ "bays": 30,
+ "mean_rate": 0.407,
+ "first_full": null,
+ "per_bay": {
+  "A1": {
+   "occupied_hours": 3.03,
+   "visits": 1,
+   "mean_stay_h": 3.03
+  },
+  "A2": {
+   "occupied_hours": 2.5,
+   "visits": 1,
+   "mean_stay_h": 2.5
+  },
+  "A3": {
+   "occupied_hours": 1.13,
+   "visits": 1,
+   "mean_stay_h": 1.13
+  },
+  "A4": {
+   "occupied_hours": 1.73,
+   "visits": 1,
+   "mean_stay_h": 1.73
+  },
+  "A5": {
+   "occupied_hours": 0.0,
+   "visits": 0,
+   "mean_stay_h": null
+  },
+  "A6": {
+   "occupied_hours": 1.87,
+   "visits": 1,
+   "mean_stay_h": 1.87
+  },
+  "A7": {
+   "occupied_hours": 1.73,
+   "visits": 1,
+   "mean_stay_h": 1.73
+  },
+  "A8": {
+   "occupied_hours": 0.03,
+   "visits": 1,
+   "mean_stay_h": 0.03
+  },
+  "A9": {
+   "occupied_hours": 3.03,
+   "visits": 1,
+   "mean_stay_h": 3.03
+  },
+  "A10": {
+   "occupied_hours": 0.3,
+   "visits": 1,
+   "mean_stay_h": 0.3
+  },
+  "B1": {
+   "occupied_hours": 0.6,
+   "visits": 1,
+   "mean_stay_h": 0.6
+  },
+  "B2": {
+   "occupied_hours": 1.67,
+   "visits": 2,
+   "mean_stay_h": 0.83
+  },
+  "B3": {
+   "occupied_hours": 3.03,
+   "visits": 1,
+   "mean_stay_h": 3.03
+  },
+  "B4": {
+   "occupied_hours": 0.0,
+   "visits": 0,
+   "mean_stay_h": null
+  },
+  "B5": {
+   "occupied_hours": 2.07,
+   "visits": 1,
+   "mean_stay_h": 2.07
+  },
+  "B6": {
+   "occupied_hours": 0.0,
+   "visits": 0,
+   "mean_stay_h": null
+  },
+  "B7": {
+   "occupied_hours": 1.33,
+   "visits": 1,
+   "mean_stay_h": 1.33
+  },
+  "B8": {
+   "occupied_hours": 0.0,
+   "visits": 0,
+   "mean_stay_h": null
+  },
+  "B9": {
+   "occupied_hours": 0.3,
+   "visits": 1,
+   "mean_stay_h": 0.3
+  },
+  "B10": {
+   "occupied_hours": 3.03,
+   "visits": 1,
+   "mean_stay_h": 3.03
+  },
+  "C1": {
+   "occupied_hours": 2.1,
+   "visits": 1,
+   "mean_stay_h": 2.1
+  },
+  "C2": {
+   "occupied_hours": 0.7,
+   "visits": 1,
+   "mean_stay_h": 0.7
+  },
+  "C3": {
+   "occupied_hours": 0.0,
+   "visits": 0,
+   "mean_stay_h": null
+  },
+  "C4": {
+   "occupied_hours": 2.07,
+   "visits": 1,
+   "mean_stay_h": 2.07
+  },
+  "C5": {
+   "occupied_hours": 2.03,
+   "visits": 1,
+   "mean_stay_h": 2.03
+  },
+  "C6": {
+   "occupied_hours": 1.57,
+   "visits": 1,
+   "mean_stay_h": 1.57
+  },
+  "C7": {
+   "occupied_hours": 0.53,
+   "visits": 1,
+   "mean_stay_h": 0.53
+  },
+  "C8": {
+   "occupied_hours": 0.33,
+   "visits": 2,
+   "mean_stay_h": 0.17
+  },
+  "C9": {
+   "occupied_hours": 0.27,
+   "visits": 1,
+   "mean_stay_h": 0.27
+  },
+  "C10": {
+   "occupied_hours": 0.0,
+   "visits": 0,
+   "mean_stay_h": null
+  }
+ },
+ "accuracy_vs_truth": 0.9846
+}

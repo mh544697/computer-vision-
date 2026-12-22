@@ -1,0 +1,18 @@
+
+== data/site1  (721 frames x 30 bays, 46% occupied, season spring, site 1)
+variant                                              acc    F1 cntMAE   exact  exact*  flips   lat
+edge density (threshold) + smoothing              70.12% 0.658   4.02    8.9%    0.1%  23.43   0.9
+MOG2 foreground share + smoothing                 73.75% 0.720   4.32   10.1%    0.0%  21.67   0.9
+learned, no empty photo, no smoothing             98.22% 0.981   0.51   64.5%   64.5%   5.90   0.0
+learned, no empty photo + smoothing               97.88% 0.977   0.58   55.5%   66.2%   0.57   1.5
+learned + empty photo + smoothing  (FULL)         98.50% 0.984   0.42   73.4%   87.9%   0.37   1.5
+FULL without stabilisation                        98.57% 0.984   0.40   73.6%   88.6%   0.43   1.5
+FULL without smoothing                            98.87% 0.988   0.34   84.9%   85.0%   5.10   0.0
+FULL without smoothing or stabilisation           98.86% 0.988   0.34   84.5%   84.6%   5.43  -0.0
+  FULL by condition (bay-frame accuracy in those frames):
+    people in view                            176 frames   98.33%
+    car moving in an aisle                     44 frames   98.71%
+    car half-way into a bay                    26 frames   97.56%
+    low sun (before 09:00 / after 16:00)      300 frames   97.36%
+    camera shifted > 3 px                      16 frames   99.58%
+  stabiliser: true sway up to 9.9 px, estimate error median 0.73 px (95th pct 1.84 px)

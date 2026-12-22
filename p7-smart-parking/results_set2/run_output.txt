@@ -1,0 +1,3 @@
+vs truth: 97.40% of bay-frames right
+91 frames in 10.6 s; peak 17/30 at 09:16, mean occupancy 45%
+-> results_set2/out/day/ (annotated.mp4, occupancy.csv, occupancy.png, summary.json)
